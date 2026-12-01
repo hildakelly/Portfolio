@@ -439,7 +439,7 @@ body {
   .project-card { transition: none; }
 }
 :root { --serif: 'Young Serif', Georgia, serif; }
-h1, h2 .project-meta h4 {
+h1, h2, h3 .project-meta h4 {
   font-family: var(--serif);
   font-weight: 400;
   letter-spacing: -0.053em;
