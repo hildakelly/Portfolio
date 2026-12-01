@@ -438,3 +438,11 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .project-card { transition: none; }
 }
+:root { --serif: 'Young Serif', Georgia, serif; }
+h1, h2, h3, .project-meta h4 {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.053em;
+  line-height: 1.14;
+}
+.hero h1 { font-size: clamp(2.45rem, 4.2vw, 4rem); }
