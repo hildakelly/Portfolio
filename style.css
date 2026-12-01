@@ -438,16 +438,7 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .project-card { transition: none; }
 }
-.hero h1 {
-  font-family: 'Young Serif', Georgia, serif;
-  font-weight: 400;
-  letter-spacing: -0.015em;
-  line-height: 1.08;
-}
 
-/* ==================================
-   PORTFOLIO TYPOGRAPHY
-   ================================== */
 
 /* Main homepage headline */
 .hero h1 {
