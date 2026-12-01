@@ -330,3 +330,112 @@ h3 {
 @media (prefers-reduced-motion: reduce) {
   .zoom-trigger img { transition: none; }
 }
+/* Palette: petal pink, ivory, pale pistachio, pine, aqua, butter */
+:root {
+  --pink:   #F8E6EF; /* header / blush */
+  --cream:  #FFFDF5; /* warm ivory */
+  --green:  #204E3C; /* dark pine type & outlines */
+  --accent: #A6C94D; /* leaf green highlights */
+  --rose:   #E7BDCE; /* small dividers */
+  --ink:    #303C35; /* body text */
+  --white:  #FFFDF8; /* card surfaces */
+  --aqua-shadow:   #AEE3E5;
+  --butter-shadow: #F6E67C;
+}
+
+/* Subtle gradients instead of flat blocks */
+body {
+  background: var(--cream);
+}
+.site-header {
+  background: linear-gradient(100deg, #F9E2EB 0%, #F9EAF0 55%, #F8E7EE 100%);
+}
+.hero, .case-hero {
+  background: linear-gradient(120deg,
+    #F8E3ED 0%,
+    #FFF4EF 52%,
+    #F3F7E9 100%);
+}
+/* Make the wave at the bottom of the hero blend into the first section. */
+.hero::after {
+  background: #FFFDF5;
+}
+.work-section {
+  background: linear-gradient(145deg,
+    #FFFDF5 0%,
+    #FFFDF5 32%,
+    #F6FAF0 72%,
+    #EDF6E9 100%);
+}
+.about-section, .case-gallery {
+  background: linear-gradient(125deg, #E8F3E9 0%, #F1F5DF 100%);
+}
+.contact-section, .case-end {
+  background: linear-gradient(110deg, #F8E5EE 0%, #FFF5ED 64%, #F0F5E7 100%);
+}
+
+/* Outlined + offset-shadow cards, inspired by Paper Gallery. */
+.featured-project {
+  background: #FFFDF8;
+  border: 1px solid var(--green);
+  border-radius: 15px;
+  box-shadow: 9px 9px 0 var(--butter-shadow);
+  overflow: hidden;
+}
+.project-card {
+  padding: 10px 10px 13px;
+  background: #FFFDF8;
+  border: 1px solid var(--green);
+  border-radius: 13px;
+  box-shadow: 7px 7px 0 var(--aqua-shadow);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.project-card:nth-child(2n) {
+  box-shadow: 7px 7px 0 var(--butter-shadow);
+}
+.project-card:hover, .project-card:focus-within {
+  transform: translate(2px, 2px);
+  box-shadow: 5px 5px 0 var(--aqua-shadow);
+}
+.project-card:nth-child(2n):hover,
+.project-card:nth-child(2n):focus-within {
+  box-shadow: 5px 5px 0 var(--butter-shadow);
+}
+.project-card img {
+  border-radius: 8px;
+}
+.project-meta {
+  padding: 13px 5px 1px;
+}
+.project-grid {
+  gap: 33px 25px; /* space for the offset shadows */
+}
+
+/* Small coordinated touches */
+.highlight::after { background: var(--accent); }
+.navigation a::after { background: var(--accent); }
+.more-heading { border-bottom-color: #D9E5D6; }
+.featured-copy .eyebrow, .eyebrow { color: var(--green); }
+.button:hover { background: #366A4F; }
+
+/* Project pages keep their existing galleries/lightboxes. */
+.case-suggestions, .sirens-overview .case-facts {
+  background: #FAFDF3;
+  border-color: #D3E2D5;
+}
+
+@media (max-width: 700px) {
+  .featured-project { box-shadow: 6px 6px 0 var(--butter-shadow); }
+  .project-card { box-shadow: 5px 5px 0 var(--aqua-shadow); }
+  .project-card:nth-child(2n) { box-shadow: 5px 5px 0 var(--butter-shadow); }
+  .project-card:hover, .project-card:focus-within {
+    box-shadow: 3px 3px 0 var(--aqua-shadow);
+  }
+  .project-card:nth-child(2n):hover,
+  .project-card:nth-child(2n):focus-within {
+    box-shadow: 3px 3px 0 var(--butter-shadow);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-card { transition: none; }
+}
