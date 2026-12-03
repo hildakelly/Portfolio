@@ -450,7 +450,7 @@ body {
 
 /* Section headings */
 h2 {
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Instrument Sans', sans-serif;
   font-weight: 700;
   letter-spacing: -0.04em;
   line-height: 1.2;
@@ -458,7 +458,7 @@ h2 {
 
 /* Project titles and smaller headings */
 h3, h4 {
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Instrument Sans', sans-serif;
   font-weight: 600;
   letter-spacing: -0.025em;
   line-height: 1.3;
@@ -466,13 +466,13 @@ h3, h4 {
 
 /* Navigation */
 nav a {
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Instrument Sans', sans-serif;
   font-weight: 500;
   letter-spacing: 0;
 }
 
 /* Body text */
 body {
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Instrument Sans', sans-serif;
 }
 
